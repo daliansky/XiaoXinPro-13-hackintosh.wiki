@@ -1,1 +1,1 @@
-Thanks to [hieplpvip](https://github.com/hieplpvip) and [stevezhengshiqi](https://github.com/stevezhengshiqi). This wiki build build is based on [XiaoMi-Pro-Hackintosh's wiki](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/wiki). 
+Thanks to [hieplpvip](https://github.com/hieplpvip) and [stevezhengshiqi](https://github.com/stevezhengshiqi). This wiki build is based on [XiaoMi-Pro-Hackintosh's wiki](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/wiki). 
