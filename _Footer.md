@@ -1,1 +1,2 @@
-Thanks to [hieplpvip](https://github.com/hieplpvip) and [stevezhengshiqi](https://github.com/stevezhengshiqi). This wiki build is based on [XiaoMi-Pro-Hackintosh's wiki](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/wiki). 
+遇到问题，看翻一下[这里](https://github.com/daliansky/XiaoXinPro-13-hackintosh/issues) 或 [这里](https://github.com/daliansky/XiaoXinPro-13-hackintosh/issues?q=is%3Aissue+is%3Aclosed)是否已有人反馈过,  
+如果是新问题，请这里发起[new issues](https://github.com/daliansky/XiaoXinPro-13-hackintosh/issues/new)
