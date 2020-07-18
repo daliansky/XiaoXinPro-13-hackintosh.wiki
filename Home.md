@@ -115,7 +115,7 @@
         <dl>
             <dt>config.plist: </dt>
             <dd>
-                <xmp>
+                <pre>
                 <key>KextsToPatch</key>
                 <array>
                     <dict>
@@ -151,7 +151,7 @@
                         <data>D4IAAAAA</data>
                     </dict>
                 </array>
-                </xmp>
+                </pre>
                 <p>
                     <img src="./images/Clover_DVMT_PATCH_0.png">
                     或
@@ -165,7 +165,7 @@
         <dl>
             <dt>config.plist: </dt>
             <dd>
-                <xmp>
+                <pre>
                 <key>Patch</key>
                 <array>
                     <dict>	
@@ -237,7 +237,7 @@
                         <integer>0</integer>	
                     </dict>
                 </array>
-                </xmp>
+                </pre>
                 <p>
                     <img src="./images/OC_DVMT_PATCH_0.png">
                     或
