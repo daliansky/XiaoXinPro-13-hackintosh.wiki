@@ -116,43 +116,43 @@
             <dt>config.plist: </dt>
             <dd>
                 <pre>
-                <code>
-                <key>KextsToPatch</key>
-                <array>
-                    <dict>
-                        <key>Comment</key>
-                        <string>DVMT for AppleIntelCFLGraphicsFramebuffer﻿ (Credits DalianSky) for 10.15.x</string>
-                        <key>Disabled</key>
-                        <false/>
-                        <key>Find</key>
-                        <data>D4KnAwAA</data>
-                        <key>InfoPlistPatch</key>
-                        <false/>
-                        <key>MatchOS</key>
-                        <string>10.15,10.15.1,10.15.2,10.15.3</string>
-                        <key>Name</key>
-                        <string>AppleIntelCFLGraphicsFramebuffer</string>
-                        <key>Replace</key>
-                        <data>D4IAAAAA</data>
-                    </dict>
-                    <dict>
-                        <key>Comment</key>
-                        <string>DVMT for AppleIntelCFLGraphicsFramebuffer﻿ (Credits DalianSky) for 10.15.x</string>
-                        <key>Disabled</key>
-                        <false/>
-                        <key>Find</key>
-                        <data>D4KPAwAA</data>
-                        <key>InfoPlistPatch</key>
-                        <false/>
-                        <key>MatchOS</key>
-                        <string>10.15.4,10.15.5,10.15.6</string>
-                        <key>Name</key>
-                        <string>AppleIntelCFLGraphicsFramebuffer</string>
-                        <key>Replace</key>
-                        <data>D4IAAAAA</data>
-                    </dict>
-                </array>
-                </code>
+<code>
+&lt;key&gt;KextsToPatch&lt;key&gt;
+&lt;array&gt;
+    &lt;dict&gt;
+        &lt;key&gt;Comment&lt;key&gt;
+        &lt;string&gt;DVMT for AppleIntelCFLGraphicsFramebuffer﻿ (Credits DalianSky) for 10.15.x&lt;string&gt;
+        &lt;key&gt;Disabled&lt;key&gt;
+        &lt;false&gt;
+        &lt;key&gt;Find&lt;key&gt;
+        &lt;data&gt;D4KnAwAA&lt;data&gt;
+        &lt;key&gt;InfoPlistPatch&lt;key&gt;
+        &lt;false&gt;
+        &lt;key&gt;MatchOS&lt;key&gt;
+        &lt;string&gt;10.15,10.15.1,10.15.2,10.15.3&lt;string&gt;
+        &lt;key&gt;Name&lt;key&gt;
+        &lt;string&gt;AppleIntelCFLGraphicsFramebuffer&lt;string&gt;
+        &lt;key&gt;Replace&lt;key&gt;
+        &lt;data&gt;D4IAAAAA&lt;data&gt;
+    &lt;dict&gt;
+    &lt;dict&gt;
+        &lt;key&gt;Comment&lt;key&gt;
+        &lt;string&gt;DVMT for AppleIntelCFLGraphicsFramebuffer﻿ (Credits DalianSky) for 10.15.x&lt;string&gt;
+        &lt;key&gt;Disabled&lt;key&gt;
+        &lt;false&gt;
+        &lt;key&gt;Find&lt;key&gt;
+        &lt;data&gt;D4KPAwAA&lt;data&gt;
+        &lt;key&gt;InfoPlistPatch&lt;key&gt;
+        &lt;false&gt;
+        &lt;key&gt;MatchOS&lt;key&gt;
+        &lt;string&gt;10.15.4,10.15.5,10.15.6&lt;string&gt;
+        &lt;key&gt;Name&lt;key&gt;
+        &lt;string&gt;AppleIntelCFLGraphicsFramebuffer&lt;string&gt;
+        &lt;key&gt;Replace&lt;key&gt;
+        &lt;data&gt;D4IAAAAA&lt;data&gt;
+    &lt;dict&gt;
+&lt;array&gt;
+</code>
                 </pre>
                 <p>
                     <img src="./images/Clover_DVMT_PATCH_0.png">
@@ -168,79 +168,79 @@
             <dt>config.plist: </dt>
             <dd>
                 <pre>
-                <code>
-                <key>Patch</key>
-                <array>
-                    <dict>	
-                        <key>Base</key>	
-                        <string></string>	
-                        <key>Comment</key>	
-                        <string>DVMTpatch-10.15-10.15.1-10.15.2-10.15.3</string>	
-                        <key>Count</key>	
-                        <integer>0</integer>	
-                        <key>Enabled</key>	
-                        <true/>	
-                        <key>Find</key>	
-                        <data>	
-                        D4KnAwAA	
-                        </data>	
-                        <key>Identifier</key>	
-                        <string>com.apple.driver.AppleIntelCFLGraphicsFramebuffer</string>	
-                        <key>Limit</key>	
-                        <integer>0</integer>	
-                        <key>Mask</key>	
-                        <data>	
-                        </data>	
-                        <key>MaxKernel</key>	
-                        <string>19.3.0</string>	
-                        <key>MinKernel</key>	
-                        <string></string>	
-                        <key>Replace</key>	
-                        <data>	
-                        D4IAAAAA	
-                        </data>	
-                        <key>ReplaceMask</key>	
-                        <data>	
-                        </data>	
-                        <key>Skip</key>	
-                        <integer>0</integer>	
-                    </dict>	
-                    <dict>	
-                        <key>Base</key>	
-                        <string></string>	
-                        <key>Comment</key>	
-                        <string>DVMTpatch-10.15.4,10.15.5,10.15.6</string>	
-                        <key>Count</key>	
-                        <integer>0</integer>	
-                        <key>Enabled</key>	
-                        <true/>	
-                        <key>Find</key>	
-                        <data>	
-                        D4KPAwAA	
-                        </data>	
-                        <key>Identifier</key>	
-                        <string>com.apple.driver.AppleIntelCFLGraphicsFramebuffer</string>	
-                        <key>Limit</key>	
-                        <integer>0</integer>	
-                        <key>Mask</key>	
-                        <data>	
-                        </data>	
-                        <key>MaxKernel</key>	
-                        <string>19.6.0</string>	
-                        <key>MinKernel</key>	
-                        <string>19.4.0</string>	
-                        <key>Replace</key>	
-                        <data>	
-                        D4IAAAAA	
-                        </data>	
-                        <key>ReplaceMask</key>	
-                        <data>	
-                        </data>	
-                        <key>Skip</key>	
-                        <integer>0</integer>	
-                    </dict>
-                </array>
-                </code>
+<code>
+&lt;key&gt;Patch&lt;key&gt;
+&lt;array&gt;
+    &lt;dict&gt;	
+        &lt;key&gt;Base&lt;key&gt;	
+        &lt;string&gt;&lt;string&gt;	
+        &lt;key&gt;Comment&lt;key&gt;	
+        &lt;string&gt;DVMTpatch-10.15-10.15.1-10.15.2-10.15.3&lt;string&gt;	
+        &lt;key&gt;Count&lt;key&gt;	
+        &lt;integer&gt;0&lt;integer&gt;	
+        &lt;key&gt;Enabled&lt;key&gt;	
+        &lt;true&gt;	
+        &lt;key&gt;Find&lt;key&gt;	
+        &lt;data&gt;	
+        D4KnAwAA	
+        &lt;data&gt;	
+        &lt;key&gt;Identifier&lt;key&gt;	
+        &lt;string&gt;com.apple.driver.AppleIntelCFLGraphicsFramebuffer&lt;string&gt;	
+        &lt;key&gt;Limit&lt;key&gt;	
+        &lt;integer&gt;0&lt;integer&gt;	
+        &lt;key&gt;Mask&lt;key&gt;	
+        &lt;data&gt;	
+        &lt;data&gt;	
+        &lt;key&gt;MaxKernel&lt;key&gt;	
+        &lt;string&gt;19.3.0&lt;string&gt;	
+        &lt;key&gt;MinKernel&lt;key&gt;	
+        &lt;string&gt;&lt;string&gt;	
+        &lt;key&gt;Replace&lt;key&gt;	
+        &lt;data&gt;	
+        D4IAAAAA	
+        &lt;data&gt;	
+        &lt;key&gt;ReplaceMask&lt;key&gt;	
+        &lt;data&gt;	
+        &lt;data&gt;	
+        &lt;key&gt;Skip&lt;key&gt;	
+        &lt;integer&gt;0&lt;integer&gt;	
+    &lt;dict&gt;	
+    &lt;dict&gt;	
+        &lt;key&gt;Base&lt;key&gt;	
+        &lt;string&gt;&lt;string&gt;	
+        &lt;key&gt;Comment&lt;key&gt;	
+        &lt;string&gt;DVMTpatch-10.15.4,10.15.5,10.15.6&lt;string&gt;	
+        &lt;key&gt;Count&lt;key&gt;	
+        &lt;integer&gt;0&lt;integer&gt;	
+        &lt;key&gt;Enabled&lt;key&gt;	
+        &lt;true&gt;	
+        &lt;key&gt;Find&lt;key&gt;	
+        &lt;data&gt;	
+        D4KPAwAA	
+        &lt;data&gt;	
+        &lt;key&gt;Identifier&lt;key&gt;	
+        &lt;string&gt;com.apple.driver.AppleIntelCFLGraphicsFramebuffer&lt;string&gt;	
+        &lt;key&gt;Limit&lt;key&gt;	
+        &lt;integer&gt;0&lt;integer&gt;	
+        &lt;key&gt;Mask&lt;key&gt;	
+        &lt;data&gt;	
+        &lt;data&gt;	
+        &lt;key&gt;MaxKernel&lt;key&gt;	
+        &lt;string&gt;19.6.0&lt;string&gt;	
+        &lt;key&gt;MinKernel&lt;key&gt;	
+        &lt;string&gt;19.4.0&lt;string&gt;	
+        &lt;key&gt;Replace&lt;key&gt;	
+        &lt;data&gt;	
+        D4IAAAAA	
+        &lt;data&gt;	
+        &lt;key&gt;ReplaceMask&lt;key&gt;	
+        &lt;data&gt;	
+        &lt;data&gt;	
+        &lt;key&gt;Skip&lt;key&gt;	
+        &lt;integer&gt;0&lt;integer&gt;	
+    &lt;dict&gt;
+&lt;array&gt;
+</code>
                 </pre>
                 <p>
                     <img src="./images/OC_DVMT_PATCH_0.png">
