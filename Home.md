@@ -31,7 +31,7 @@
 <br>
 
 <details>
-<summary><font size=5>2.我的小新pro13 黑苹果要哪个 EFI？</font></summary>
+<summary><font size=5>2.我的小新pro13 黑苹果要用哪个 EFI？</font></summary>
 <p>目前 <code>EFI</code>的选择主要与 <font color=red>CPUID</font> 、<font color=red>DVMT</font> 有关</p>
 <fieldset>
     <legend><font size=3x>查看本机CPUID</font></legend>
