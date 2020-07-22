@@ -109,7 +109,7 @@
 </fieldset>
 <br>
 <fieldset>
-    <legend><font size=3x>DVMT 补丁</font></legend>
+    <legend><font size=3x>DVMT 补丁(以下仅支持macOS版到15.6，即15.0～15.6)</font></legend>
     <details>
         <summary><code>Clover</code></summary>
         <dl>
@@ -250,6 +250,23 @@
             </dd>
         </dl>
     </details>
+    <details>
+        <summary><code>测试版 BIOS</code></summary>
+        <dl>
+            <dt><h2>申明：刷测试版BIOS，出现任何后果，后果自负</h2></dt>
+            <dd>
+                 下载地址，以及 来源说明：
+                 <p><a href="https://github.com/daliansky/XiaoXinPro-13-hackintosh/releases/tag/v2.1.3" _target="blank">测试版 BIOS 下载地址</a></p>
+                 <p><a href="https://weibo.com/1715518577/J6F70jS9l" _target="blank">来源1 https://weibo.com/1715518577/J6F70jS9l</a><br>
+                 <a href="http://t.cn/A6L4v5jg" _target="blank">来源2 http://t.cn/A6L4v5jg</a></p>
+                 <p><h2>解锁 DVMT 、 CFG 【或参考@Donald 《修改DVMT Pre-Allocated数值⽅法》】:</h2></p>
+
+<p>DVMT =64M；位置：Advanced -> System Agent -> Graphics Configura -> DVMT PreAllocated</p>
+<p>CFG =disable；位置：Advanced -> Power Performanc -> CPU Power Manage -> CPU
+Lock Configura</p>
+            </dd>
+        </dl>
+    </detaiils>
 </fieldset>
 </details>
 
