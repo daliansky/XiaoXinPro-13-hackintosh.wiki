@@ -109,7 +109,12 @@
 </fieldset>
 <br>
 <fieldset>
-    <legend><font size=3x>DVMT 补丁(以下仅支持macOS版到15.6，即15.0～15.6)</font></legend>
+    <legend><font size=3x>DVMT 补丁</font></legend>
+    <details open="open">
+    <dl>
+        以下OC、Clover 仅支持macOS版到15.6，即15.0～15.6；<br>测试版BIOS修改不分macOS 版本
+    </dl>
+    </details>
     <details>
         <summary>E.<code>Clover</code></summary>
         <dl>
