@@ -261,8 +261,9 @@
             <dt><h2>申明：刷测试版BIOS，出现任何后果，后果自负</h2></dt>
             <dd>
                  下载地址，以及 来源说明：
-                 <p><a href="https://github.com/daliansky/XiaoXinPro-13-hackintosh/releases/tag/v2.1.3" _target="blank">测试版 BIOS 下载地址</a></p>
-                 <p><a href="https://weibo.com/1715518577/J6F70jS9l" _target="blank">来源1 https://weibo.com/1715518577/J6F70jS9l</a><br>
+                 <p><a href="https://github.com/daliansky/XiaoXinPro-13-hackintosh/releases/tag/v2.1.3" _target="blank">测试版 BIOS 下载地址 ( CLCN32WW.DPC10.rar
+)</a></p>
+                 <p><a href="https://weibo.com/1715518577/J6F70jS9l" _target="blank">来源1 https://weibo.com/1715518577/J6F70jS9l (需要登陆微博)</a><br>
                  <a href="http://t.cn/A6L4v5jg" _target="blank">来源2 http://t.cn/A6L4v5jg</a></p>
                  <p><h2>解锁 DVMT 、 CFG 【或参考@Donald 《修改DVMT Pre-Allocated数值⽅法》】:</h2></p>
 
