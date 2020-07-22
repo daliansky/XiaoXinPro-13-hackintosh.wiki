@@ -111,7 +111,7 @@
 <fieldset>
     <legend><font size=3x>DVMT 补丁(以下仅支持macOS版到15.6，即15.0～15.6)</font></legend>
     <details>
-        <summary><code>Clover</code></summary>
+        <summary>E.<code>Clover</code></summary>
         <dl>
             <dt>config.plist: </dt>
             <dd>
@@ -163,7 +163,7 @@
         </dl>
     </details>
     <details>
-        <summary><code>OC</code></summary>
+        <summary>F.<code>OC</code></summary>
         <dl>
             <dt>config.plist: </dt>
             <dd>
@@ -251,7 +251,7 @@
         </dl>
     </details>
     <details>
-        <summary><code>测试版 BIOS</code></summary>
+        <summary>G.<code>测试版 BIOS</code></summary>
         <dl>
             <dt><h2>申明：刷测试版BIOS，出现任何后果，后果自负</h2></dt>
             <dd>
