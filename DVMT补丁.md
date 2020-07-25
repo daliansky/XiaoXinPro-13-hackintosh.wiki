@@ -137,16 +137,16 @@
 ### 测试版BIOS  
 来源说明以及下载地址  
 [来源1 (需要登陆微博下访问) https://weibo.com/1715518577/J6F70jS9l](https://weibo.com/1715518577/J6F70jS9l)  
-[来源2 (内含下载地址，二维码地址(https://ww.lanzous.com/id491tg)) http://t.cn/A6L4v5jg ](http://t.cn/A6L4v5jg)  
+[来源2 (内含下载地址，二维码地址【 https://ww.lanzous.com/id491tg 】) http://t.cn/A6L4v5jg ](http://t.cn/A6L4v5jg)  
 
 [GitHub备份下载地址](./files/CLCN32WW.DPC10.rar)
 
 #### MD5
 ```
-abc@MacBook-Air Desktop % md5 /Users/abc/Desktop/CLCN32WW.DPC10.rar 
-MD5 (/Users/abc/Desktop/CLCN32WW.DPC10.rar) = b3487b30e118e430c3238fc3739f7ef7
-abc@MacBook-Air Desktop % md5 /Users/abc/Desktop/CLCN32WW.DPC10.exe 
-MD5 (/Users/abc/Desktop/CLCN32WW.DPC10.exe) = 6610e16a4f0d7f1c0200569cd46200d2
+md5 CLCN32WW.DPC10.rar 
+MD5 (/CLCN32WW.DPC10.rar) = b3487b30e118e430c3238fc3739f7ef7
+md5 CLCN32WW.DPC10.exe 
+MD5 (/CLCN32WW.DPC10.exe) = 6610e16a4f0d7f1c0200569cd46200d2
 ```
 
 ### 测试版 BIOS 解锁 DVMT 、 CFG
@@ -169,7 +169,7 @@ B.`CFG =disable`
 
 
 参考：  
-[Common-patches-for-hackintosh](https://github.com/athlonreg/Common-patches-for-hackintosh)
+[Common-patches-for-hackintosh](https://github.com/athlonreg/Common-patches-for-hackintosh)  
 [官方BIOS 设置 小新Pro 13 Intel版BIOS模式](https://zhuanlan.zhihu.com/p/92981005)  
 [小新Pro 13 intel版 BIOS讲解教程视频(上)](https://www.bilibili.com/video/BV1VE411i7uD)  
 [小新Pro 13 Intel版 BIOS讲解教程(下)](https://www.bilibili.com/video/BV1BJ411E7tS)  
