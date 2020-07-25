@@ -150,6 +150,9 @@ MD5 (/CLCN32WW.DPC10.exe) = 6610e16a4f0d7f1c0200569cd46200d2
 ```
 
 ### 测试版BIOS 解锁 DVMT 、 CFG
+注意：如果提示版本问题，例如要回刷至低版，请进入BIOS的Configuration找到BIOS Back Flash改成Enabled，然后按FN+F10或者F10保存，
+插好充电线以防意外，耐心等待自动重启，中间不用干预！
+
 A.`DVMT = 64M`  
 ```
 位置：Advanced -> System Agent -> Graphics Configura -> DVMT PreAllocated
