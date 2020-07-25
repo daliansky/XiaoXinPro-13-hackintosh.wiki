@@ -169,6 +169,7 @@ B.`CFG =disable`
 
 
 参考：  
+[Common-patches-for-hackintosh](https://github.com/athlonreg/Common-patches-for-hackintosh)
 [官方BIOS 设置 小新Pro 13 Intel版BIOS模式](https://zhuanlan.zhihu.com/p/92981005)  
 [小新Pro 13 intel版 BIOS讲解教程视频(上)](https://www.bilibili.com/video/BV1VE411i7uD)  
 [小新Pro 13 Intel版 BIOS讲解教程(下)](https://www.bilibili.com/video/BV1BJ411E7tS)  

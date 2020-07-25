@@ -1,5 +1,12 @@
 # 查看本机 `CPUID`
 
+## i5 和 i7 的CPUID
+```
+i5：BFEBFBFF000806EC(0x0806EC)
+i7：BFEBFBFF000A0660(0x0A0660)
+PS: i5显示 0x0A0660 当i7的处理(以下说到)
+```
+
 ## Windows 下:  
 `Windows` 下 `CMD` 输入查看 `CPUID`:  
 `wmic cpu get processorid`
@@ -10,21 +17,18 @@
 ![macOS_CPUID](./images/macOS_CPUID.png)
 
 
-## i5 和 i7 的CPUID
+## 部分特殊的 i5 和 i7 的处理
+注意：
 ```
-i5：BFEBFBFF000806EC(0x0806EC)
-i7：BFEBFBFF000A0660(0x0A0660)
+CPU为i7-10710U的需要仿冒cpuid ：0x0806EC、0x0806EB 或其他），才能正常安装并驱动集显
 PS: i5显示 0x0A0660 当i7的处理
 ```
-
-## 部分特殊的 i5 和 i7 的处理
-注意：`i5显示 0x0A0660 当i7的处理`
 
 ### Clover / config.plist
 ```
 KernelAndKextPatches / FakeCPUID：0x0806EB
 或
-KernelAndKextPatches / FakeCPUID：0x0806EB
+KernelAndKextPatches / FakeCPUID：0x0806EC
 ```
 ### OC / config.plist
 ```
