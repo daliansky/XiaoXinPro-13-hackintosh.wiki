@@ -141,7 +141,7 @@
 
 [GitHub备份下载地址](./files/CLCN32WW.DPC10.rar)
 
-#### MD5
+#### 测试版BIOS MD5
 ```
 md5 CLCN32WW.DPC10.rar 
 MD5 (/CLCN32WW.DPC10.rar) = b3487b30e118e430c3238fc3739f7ef7
@@ -149,7 +149,7 @@ md5 CLCN32WW.DPC10.exe
 MD5 (/CLCN32WW.DPC10.exe) = 6610e16a4f0d7f1c0200569cd46200d2
 ```
 
-### 测试版 BIOS 解锁 DVMT 、 CFG
+### 测试版BIOS 解锁 DVMT 、 CFG
 A.`DVMT = 64M`  
 ```
 位置：Advanced -> System Agent -> Graphics Configura -> DVMT PreAllocated
