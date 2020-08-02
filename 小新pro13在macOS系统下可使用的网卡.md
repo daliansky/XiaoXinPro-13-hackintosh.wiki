@@ -1,3 +1,3 @@
 - [[AX201或AX200]]  
 - [DW系列等如：DW1820A](https://blog.daliansky.net/DW1820A_BCM94350ZAE-driver-inserts-the-correct-posture.html)  
-- 拆机白苹果网卡如：BCM94360CS2、BCM943602CS、BCM9460CS等
+- [[白果拆机网卡]]
