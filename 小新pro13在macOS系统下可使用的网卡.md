@@ -1,3 +1,3 @@
-- [[AX201或AX200]]  
+- [[AX201(AX200)]]  
 - [DW系列等如：DW1820A](https://blog.daliansky.net/DW1820A_BCM94350ZAE-driver-inserts-the-correct-posture.html)  
 - [[白果拆机网卡]]
