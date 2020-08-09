@@ -5,8 +5,7 @@
 https://github.com/xzhih/one-key-hidpi  
 https://github.com/xzhih/one-key-hidpi/blob/master/README-zh.md  中文  
 
-如果以上无法使用，可以下载上面👆的仓库，参考上面链接里提到的`本地模式`，
-或者使用以下脚本：  
+如果以上无法使用，可以下载上面👆的仓库，参考上面链接里提到的`本地模式(Local Mode)`，或者使用以下脚本：  
 ```
 sh -c "$(curl -fsSL https://html.sqlsec.com/hidpi.sh)"  
 ```
