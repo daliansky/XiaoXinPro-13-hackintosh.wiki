@@ -46,6 +46,7 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/xzhih/one-key-hidpi/mast
 ***AAPL,ig-platform-id*** : `0400A53E `  
 ***device-id***: `A53E0004`  
 以上参考[来源](https://github.com/daliansky/XiaoXinPro-13-hackintosh/issues/19#issuecomment-614524180)  
+更多参考 [WhateverGreen/Manual/FAQ.IntelHD.en.md](https://github.com/acidanthera/WhateverGreen/blob/master/Manual/FAQ.IntelHD.en.md) 或 [中文](https://github.com/acidanthera/WhateverGreen/blob/master/Manual/FAQ.IntelHD.cn.md)
 
 
 # 附加 `Big Sur(11)`
