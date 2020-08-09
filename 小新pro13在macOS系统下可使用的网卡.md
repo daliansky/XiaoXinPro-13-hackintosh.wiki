@@ -1,3 +1,26 @@
 - [[AX201-and-AX200]]  
-- [DW系列等如：DW1820A](https://blog.daliansky.net/DW1820A_BCM94350ZAE-driver-inserts-the-correct-posture.html)  
 - [[白果拆机网卡]]
+- [DW系列等如：DW1820A](https://blog.daliansky.net/DW1820A_BCM94350ZAE-driver-inserts-the-correct-posture.html)  
+- BCM94352Z
+- ...
+
+# 简单说下 BCM94352Z
+网上说这种所谓的免驱网卡，  
+最开始只在亚马孙 看到 这种新款BCM94352Z  
+后来闲鱼和淘宝也能见到，从价格上看出此卡的不凡  
+描述为：
+
+```
+黑苹果可免驱
+隔空、接力均支持
+随航有客户测试也可以
+支持的系统: WIN7 / WIN8 / WIN8.1 / WIN10 / 黑苹果
+```
+
+该网卡的参数与 ***白果拆机网卡*** `BCM94360CS2`的参数极为相似，  
+无证据估计猜测可能也许是`刷`了此卡的固件?  
+具体不详  
+
+***申明***  
+这里不推荐任何网卡，  
+只是简单描述`小新pro13`在`macOS`下可以使用的网卡  

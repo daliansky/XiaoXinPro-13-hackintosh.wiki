@@ -1,0 +1,50 @@
+# 关于 HiDPI
+[HiDPI是什么？以及黑苹果如何开启HiDPI](https://www.sqlsec.com/2018/09/hidpi.html)
+
+# 一键脚本
+https://github.com/xzhih/one-key-hidpi  
+https://github.com/xzhih/one-key-hidpi/blob/master/README-zh.md  中文  
+
+如果以上无法使用，可以下载上面👆的仓库，参考上面链接里提到的`本地模式`，
+或者使用以下脚本：  
+```
+sh -c "$(curl -fsSL https://html.sqlsec.com/hidpi.sh)"  
+```
+
+
+# RDM
+https://github.com/avibrazil/RDM  此仓库很久没更新  
+https://github.com/usr-sse2/RDM/releases  forked上面仓库更新  
+
+# 脚本使用
+以下作为一个参考例子：   
+[使用方法](https://github.com/xzhih/one-key-hidpi/blob/master/README-zh.md#%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)  
+```
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/xzhih/one-key-hidpi/master/hidpi.sh)"
+```
+以下操作仅参考：  
+1.选择注入EDID：```（2） Enable HIDPI （with EDID）  ```  
+2.显示Icon(Display Icon)：```（6） Do not change ```  
+3.选择分辨率(resolution config):
+```（6） Manual input resolution```  
+4.手动输入分辨率：
+```1680x1650 1440x900 1024x640```  
+5.上面输入格式为：1680小写字母`x`1650`空格键`1440小写字母`x`900  
+6.重启系统，使其生效    
+7.使用 `RDM` 选择你需要显示的分辨率，带⚡️的才是支持HiDPI 效果的分辨率  
+
+![HiDPi.png](./images/HiDPi.png)  
+
+# 注意
+如果出现`闪屏`、`花屏`等现象，尝试设置如下：  
+***机型***：`小新pro13 i7`  
+***AAPL,ig-platform-id*** : `0500A63E `  
+***device-id***: `A63E0000` 
+以上仅参考  
+
+
+# 附加 `Big Sur(11)`
+https://github.com/xzhih/one-key-hidpi/issues  
+上面链接找到几个解决方案：  
+https://github.com/xzhih/one-key-hidpi/issues/136  
+https://github.com/xzhih/one-key-hidpi/issues/133  

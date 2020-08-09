@@ -8,4 +8,5 @@
 
 - [联想小新PRO 13 2019兼macOS Catalina安装教程](https://blog.daliansky.net/Lenovo-Xiaoxin-PRO-13-2019-and-macOS-Catalina-Installation-Tutorial.html)
 
+- [[HiDPi]]
 
