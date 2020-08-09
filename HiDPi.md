@@ -39,8 +39,8 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/xzhih/one-key-hidpi/mast
 如果出现`闪屏`、`花屏`等现象，尝试设置如下：  
 ***机型***：`小新pro13 i7`  
 ***AAPL,ig-platform-id*** : `0500A63E `  
-***device-id***: `A63E0000` 
-以上仅参考  
+***device-id***: `A63E0000`  
+以上参考[来源](https://github.com/daliansky/XiaoXinPro-13-hackintosh/issues/19#issuecomment-614524180)  
 
 
 # 附加 `Big Sur(11)`
