@@ -1,11 +1,10 @@
 # `小新pro13` 使用 `AX201(AX200)` 网卡在`macOS` 系统下 的简单说明
 
-## 需要参考下面的使用教程，操作无误下，重启系统，手动开启(或 显示)【`以太网`】才能使用！
-
 这里以 `OC` 为例，`Clover`类推:
 ```
-找到 有关网卡注入 ASPM 的位置，找到并注释它! 
-驱动开发者表示 注入 ASPM 似乎对 Intel 网卡支持不好，详情不知！
+1、找到 有关网卡注入 ASPM 的位置，找到并注释它! 
+2、驱动开发者表示 注入 ASPM 似乎对 Intel 网卡支持不好，详情不知！
+3、一定重启系统使驱动生效，手动开启(或 显示)【`以太网`】才能使用！
 ```
 
 ## AX201(AX200) 网卡 相关驱动和客户端 
@@ -19,12 +18,12 @@ https://github.com/OpenIntelWireless/HeliPort/releases
 AX201(AX200) 仅需要：
 ```
 itlwmx.kext                  ( Wi-Fi 驱动，走以太网，带`x`的)
-HeliPort.app                 ( Wi-Fi 对应的 HeliPort 官方客户端)
+HeliPort.app(dmg)            ( Wi-Fi 对应的 HeliPort 官方客户端)
 IntelBluetoothInjector.kext  ( Bluetooth 开关)
 IntelBluetoothFirmware.kext  ( Bluetooth 驱动)
 
 ```
-将上面三个驱动放入`OC/kexts`，
+将上面三个驱动放入`OC/kexts`，  
 安装客户端 `HeliPort.app(dmg)`，目前仅支持安装到应用程序，不支持其他路径下打开，会提示错误
 
 
@@ -99,7 +98,7 @@ IntelBluetoothFirmware.kext  ( Bluetooth 驱动)
 ## PS: `以上改动仅以 小新pro13 的 EFI 而定，不代表其他机型需要做此改动！`
 
 # 添加驱动
-接着在 `OC/config.plist` 【 `Clover 不需要在config.plist添加`】 添加上面提到的三个相关驱动:  
+接着在 `OC/config.plist` 【 `Clover 不需要在config.plist`】 添加上面提到的三个相关驱动:  
 ```
 <key>Kernel</key>
 <dict>
@@ -155,6 +154,7 @@ IntelBluetoothFirmware.kext  ( Bluetooth 驱动)
         </dict>
     </array>
 ```
+# 说明操作
 - `在这里 以网卡驱动放入 kexts文件夹 重启系统后生效为例，一定要重启！`，不然不会出现下面的【 以太网 】。另外，存在有线网卡时，也会出现 【 以太网】。
 - 打开 【 启动台 -> 系统偏好设置 -> 网络 -> 左下角 ->【 + 】-> 选【 以太网 】-> 应用
 - A.配合 `HeliPort(客户端)` 使用会获得更好的使用体验！(`打开的客户端在状态栏下，Wi-Fi logo，显示更多信息 快捷键：win + 点击logo`)
@@ -162,9 +162,6 @@ IntelBluetoothFirmware.kext  ( Bluetooth 驱动)
 操作：【 itlwmx.kext -> 右键 -> 显示包内容 】: `itlwmx.kext / Contents / Info.plist`:  
 `IOKitPersonalities / itlwmx/WiFiConfig / WiFi_1、WiFi_2、WiFi_3、WiFi_4`
 - **成功连接标志**：- 打开 【 启动台 -> 系统偏好设置 -> 网络 -> 【 以太网或你命名的以太网 】，`显示 绿色 表示 成功连接`；
-
-## 题外话
-AX卡(`AX200`、`AX201` 属于`二代网卡`) 扫描，数据加解密等工作(速率控制)全部都是硬件做的
 
 # AX201(AX200)蓝牙版本
 - [查看蓝牙版本](https://www.sordum.org/10772/bluetooth-version-finder-v1-1/)
@@ -187,24 +184,23 @@ LMP 1.x – Bluetooth 1.1
 LMP 0.x – Bluetooth 1.0b
 ```
 
-
-# 如果使用中遇到任何问题：  
+# 附加：  
 
 - OpenIntelWireless 官方文档( **推荐** )：  
 https://openintelwireless.github.io/  
 https://openintelwireless.gitee.io/  
 
 
-- AX201(或AX200) 网卡驱动有任何问题在下面发起issues:  
+- 使用 AX201(或AX200) 网卡驱动时有任何问题、建议在下面发起issues:  
 https://github.com/OpenIntelWireless/itlwm/issues  
 
-- 客户端有任何问题在下面链接发起issues：  
+- 使用 HeliPort 客户端 有任何问题、建议在下面链接发起issues：  
 https://github.com/OpenIntelWireless/HeliPort/issues
 
-- 蓝牙有任何问题在下面发起issues:  
+- 使用 蓝牙有任何问题、建议在下面发起issues:  
 https://github.com/OpenIntelWireless/IntelBluetoothFirmware/issues  
 
 参考资料：  
+- [查看蓝牙版本](https://www.sordum.org/10772/bluetooth-version-finder-v1-1/)
 - [AX200的使用教程 #146](https://github.com/OpenIntelWireless/itlwm/issues/146)  
 - [英特尔® Wi-Fi 6 AX201 (Gig+)](https://ark.intel.com/content/www/cn/zh/ark/products/130293/intel-wi-fi-6-ax201-gig.html)  VS [英特尔® Wi-Fi 6 AX200](https://ark.intel.com/content/www/cn/zh/ark/products/189347/intel-wi-fi-6-ax200-gig.html) && [两者对比](https://ark.intel.com/content/www/cn/zh/ark/compare.html?productIds=130293,189347)
-- [查看蓝牙版本](https://www.sordum.org/10772/bluetooth-version-finder-v1-1/)
