@@ -42,6 +42,9 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/xzhih/one-key-hidpi/mast
 ***机型***：`小新pro13 i7`  
 ***AAPL,ig-platform-id*** : `0500A63E `  
 ***device-id***: `A63E0000`  
+或  
+***AAPL,ig-platform-id*** : `0400A53E `  
+***device-id***: `A53E0004`  
 以上参考[来源](https://github.com/daliansky/XiaoXinPro-13-hackintosh/issues/19#issuecomment-614524180)  
 
 
