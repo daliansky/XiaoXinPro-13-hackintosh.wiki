@@ -34,19 +34,49 @@ IntelBluetoothFirmware.kext  ( Bluetooth 驱动)
 如以下位置( `如果找不到对应的网卡ASPM注入设置就忽略，暂时发现只在小新pro13 上需要此操作`)：
 
   
-```
+```diff
 <key>DeviceProperties</key>
 <dict>
     <key>Add</key>
     <dict>
         <key>PciRoot(0x0)/Pci(0x1C,0x0)</key>
         <dict>
-            <key>pci-aspm-default</key>
+-            <key>pci-aspm-default</key>
++            <key>#pci-aspm-default</key>
             <data>
             AgAAAA==
             </data>
         </dict>
         <key>PciRoot(0x0)/Pci(0x1C,0x0)/Pci(0x0,0x0)</key>
+        <dict>
+-            <key>pci-aspm-default</key>
++            <key>#pci-aspm-default</key>
+            <data>
+            AgEAAA==
+            </data>
+        </dict>
+    </dict>
+    <key>Delete</key>
+    <dict/>
+</dict>
+```
+或
+
+```diff
+<key>DeviceProperties</key>
+<dict>
+    <key>Add</key>
+    <dict>
+-       <key>PciRoot(0x0)/Pci(0x1C,0x0)</key>
++       <key>#PciRoot(0x0)/Pci(0x1C,0x0)</key>
+        <dict>
+            <key>pci-aspm-default</key>
+            <data>
+            AgAAAA==
+            </data>
+        </dict>
+-       <key>PciRoot(0x0)/Pci(0x1C,0x0)/Pci(0x0,0x0)</key>
++       <key>#PciRoot(0x0)/Pci(0x1C,0x0)/Pci(0x0,0x0)</key>
         <dict>
             <key>pci-aspm-default</key>
             <data>
@@ -59,16 +89,7 @@ IntelBluetoothFirmware.kext  ( Bluetooth 驱动)
 </dict>
 ```
 
-修改：
-```
-<key>pci-aspm-default</key> 注释(或禁用)为 <key>#pci-aspm-default</key>
-```
-或
-```
-<key>PciRoot(0x0)/Pci(0x1C,0x0)</key> 注释(或禁用)为 <key>#PciRoot(0x0)/Pci(0x1C,0x0)</key>
-<key>PciRoot(0x0)/Pci(0x1C,0x0)/Pci(0x0,0x0)</key> 注释(或禁用)为 <key>#PciRoot(0x0)/Pci(0x1C,0x0)/Pci(0x0,0x0)</key>
-```
-注释(或禁用)后效果：  
+以上二选一，举例：注释(或禁用)后效果：  
 ```
 <key>DeviceProperties</key>
 <dict>
