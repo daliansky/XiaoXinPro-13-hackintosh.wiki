@@ -175,6 +175,7 @@ IntelBluetoothFirmware.kext  ( Bluetooth 驱动)
             <string>Contents/Info.plist</string>
         </dict>
     </array>
+</dict>
 ```
 # 说明操作
 - `在这里 以网卡驱动放入 kexts文件夹 重启系统后生效为例，一定要重启！`，不然不会出现下面的【 以太网 】。另外，存在有线网卡时，也会出现 【 以太网】。
