@@ -31,8 +31,8 @@ IntelBluetoothFirmware.kext  ( Bluetooth 驱动)
 参考 [AX200的使用教程 #146](https://github.com/OpenIntelWireless/itlwm/issues/146)：
 ## 简单使用教程  
 在 `OC/config.plist` 找到 `有关网卡注入ASPM`的位置，找到并注释它：  
-如以下位置( `如果找不到对应的网卡ASPM注入设置就忽略，暂时发现只在小新pro13 上需要此操作`)：
-
+如以下位置( `如果找不到对应的网卡ASPM注入设置就忽略，暂时发现只在小新pro13 上需要此操作`)  
+### 以下二选一
   
 ```diff
 <key>DeviceProperties</key>
@@ -89,7 +89,8 @@ IntelBluetoothFirmware.kext  ( Bluetooth 驱动)
 </dict>
 ```
 
-以上二选一，举例：注释(或禁用)后效果：  
+举例：注释(或禁用)后效果：  
+
 ```
 <key>DeviceProperties</key>
 <dict>
