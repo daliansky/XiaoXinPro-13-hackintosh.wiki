@@ -91,7 +91,7 @@ IntelBluetoothFirmware.kext  ( Bluetooth 驱动)
 
 举例：注释(或禁用)后效果：  
 
-```
+```xml
 <key>DeviceProperties</key>
 <dict>
     <key>Add</key>
@@ -121,7 +121,7 @@ IntelBluetoothFirmware.kext  ( Bluetooth 驱动)
 
 # 添加驱动
 接着在 `OC/config.plist` 【 `Clover 不需要在config.plist`】 添加上面提到的三个相关驱动:  
-```
+```xml
 <key>Kernel</key>
 <dict>
     <key>Add</key>
