@@ -1,23 +1,24 @@
 # `小新pro13` 使用 `AX201(AX200)` 网卡在`macOS` 系统下 的简单说明
 
-这里以 `OC` 为例，`Clover`类推:
+这里以 `OC` 为例( `Clover`下请自行测试)  
+这里以 `OpenIntelWireless` 组织开源的驱动为例   
 ```
 1、找到 有关网卡注入 ASPM 的位置，找到并注释它! 
-2、驱动开发者表示 注入 ASPM 似乎对 Intel 网卡支持不好，详情不知！
-3、一定重启系统使驱动生效，手动开启(或 显示)【`以太网`】才能使用！
+2、网卡驱动开发者 表示 注入 ASPM 似乎对 Intel 网卡支持不好，详情不知！
+3、一定重启系统使驱动生效，手动开启(或 显示)【 以太网 】才能使用！
 ```
 
 ## AX201(AX200) 网卡 相关驱动和客户端 
 Wi-Fi 驱动下载：  
 https://github.com/OpenIntelWireless/itlwm/releases  
-蓝牙 驱动：  
+蓝牙 驱动、蓝牙开关驱动：  
 https://github.com/OpenIntelWireless/IntelBluetoothFirmware/releases  
 HeliPort 客户端：  
 https://github.com/OpenIntelWireless/HeliPort/releases  
 
 AX201(AX200) 仅需要：
 ```
-itlwmx.kext                  ( Wi-Fi 驱动，走以太网，带`x`的)
+itlwmx.kext                  ( Wi-Fi 驱动，走以太网，带`x`的才支持AX200、AX201)
 HeliPort.app(dmg)            ( Wi-Fi 对应的 HeliPort 官方客户端)
 IntelBluetoothInjector.kext  ( Bluetooth 开关)
 IntelBluetoothFirmware.kext  ( Bluetooth 驱动)
@@ -208,6 +209,8 @@ LMP 0.x – Bluetooth 1.0b
 ```
 
 # 附加：  
+
+## OpenIntelWireless
 
 - OpenIntelWireless 官方文档( **推荐** )：  
 https://openintelwireless.github.io/  
