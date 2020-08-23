@@ -226,7 +226,7 @@ https://github.com/OpenIntelWireless/HeliPort/issues
 - 使用 蓝牙有任何问题、建议在下面发起issues:  
 https://github.com/OpenIntelWireless/IntelBluetoothFirmware/issues  
 
-参考资料：  
+## 参考资料：  
 - [查看蓝牙版本](https://www.sordum.org/10772/bluetooth-version-finder-v1-1/)
 - [AX200的使用教程 #146](https://github.com/OpenIntelWireless/itlwm/issues/146)  
 - [英特尔® Wi-Fi 6 AX201 (Gig+)](https://ark.intel.com/content/www/cn/zh/ark/products/130293/intel-wi-fi-6-ax201-gig.html)  VS [英特尔® Wi-Fi 6 AX200](https://ark.intel.com/content/www/cn/zh/ark/products/189347/intel-wi-fi-6-ax200-gig.html) && [两者对比](https://ark.intel.com/content/www/cn/zh/ark/compare.html?productIds=130293,189347)
