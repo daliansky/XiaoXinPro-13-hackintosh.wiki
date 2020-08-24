@@ -138,7 +138,7 @@ IntelBluetoothFirmware.kext  ( Bluetooth 驱动)
             <key>BundlePath</key>
             <string>itlwmx.kext</string>
             <key>Comment</key>
-            <string>AX200 Wi-Fi</string>
+            <string>Intel Wi-Fi</string>
             <key>Enabled</key>
             <true/>
             <key>ExecutablePath</key>
@@ -152,13 +152,13 @@ IntelBluetoothFirmware.kext  ( Bluetooth 驱动)
         </dict>
         <dict>
             <key>BundlePath</key>
-            <string>IntelBluetoothFirmware.kext</string>
+            <string>IntelBluetoothInjector.kext</string>
             <key>Comment</key>
-            <string>AX200 Bluetooth Firmware</string>
+            <string>Intel Bluetooth Injector</string>
             <key>Enabled</key>
             <true/>
             <key>ExecutablePath</key>
-            <string>Contents/MacOS/IntelBluetoothFirmware</string>
+            <string></string>
             <key>MaxKernel</key>
             <string></string>
             <key>MinKernel</key>
@@ -168,13 +168,13 @@ IntelBluetoothFirmware.kext  ( Bluetooth 驱动)
         </dict>
         <dict>
             <key>BundlePath</key>
-            <string>IntelBluetoothInjector.kext</string>
+            <string>IntelBluetoothFirmware.kext</string>
             <key>Comment</key>
-            <string>AX200 Bluetooth Switch</string>
+            <string>Intel Bluetooth Firmware</string>
             <key>Enabled</key>
             <true/>
             <key>ExecutablePath</key>
-            <string></string>
+            <string>Contents/MacOS/IntelBluetoothFirmware</string>
             <key>MaxKernel</key>
             <string></string>
             <key>MinKernel</key>
