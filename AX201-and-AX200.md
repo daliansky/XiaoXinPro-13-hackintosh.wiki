@@ -2,11 +2,12 @@
 
 这里以 `OC` 为例( `Clover`下请自行测试)  
 这里以 `OpenIntelWireless` 组织开源的驱动为例   
-```
-1、找到 有关网卡注入 ASPM 的位置，找到并注释它! 
-2、网卡驱动开发者 表示 注入 ASPM 似乎对 Intel 网卡支持不好，详情不知！
-3、一定重启系统使驱动生效，手动开启(或 显示)【 以太网 】才能使用！
-```
+
+**08-24-2020更： 在 `Big Sur`测试不禁用ASPM 注入也能正常使用AX200/AX201**  
+~~1、找到 有关网卡注入 ASPM 的位置，找到并注释它!~~  
+~~2、网卡驱动开发者 表示 注入 ASPM 似乎对 Intel 网卡支持不好，详情不知！~~  
+3、一定重启系统使驱动生效，手动开启(或 显示)【 以太网 】才能使用！  
+
 
 ## AX201(AX200) 网卡 相关驱动和客户端 
 Wi-Fi 驱动下载：  
@@ -33,6 +34,10 @@ IntelBluetoothFirmware.kext  ( Bluetooth 驱动)
 ## 简单使用教程  
 在 `OC/config.plist` 找到 `有关网卡注入ASPM`的位置，找到并注释它：  
 如以下位置( `如果找不到对应的网卡ASPM注入设置就忽略，暂时发现只在小新pro13 上需要此操作`)  
+**08-24-2020更： 在Big Sur中不禁用ASPM 注入也能正常使用AX200/AX201**  
+如果驱动在重启系统后，
+无法在【 启动台 -> 系统偏好设置 -> 网络 -> 左下角 ->【 + 】-> 无法显示【 以太网 】
+不妨通过以下设置
 ### 以下二选一
   
 ```diff
@@ -119,6 +124,8 @@ IntelBluetoothFirmware.kext  ( Bluetooth 驱动)
 ![AX200_xiaoxinPro13_0.png](./images/AX200_xiaoxinPro13_0.png)
 ![AX200_xiaoxinPro13_1.png](./images/AX200_xiaoxinPro13_1.png)
 ## PS: `以上改动仅以 小新pro13 的 EFI 而定，不代表其他机型需要做此改动！`
+**08-24-2020更： 在Big Sur中不禁用ASPM 注入也能正常使用AX200/AX201**  
+
 
 # 添加驱动
 接着在 `OC/config.plist` 【 `Clover 不需要在config.plist`】 添加上面提到的三个相关驱动:  
