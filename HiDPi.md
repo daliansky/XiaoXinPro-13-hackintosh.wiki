@@ -30,7 +30,7 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/xzhih/one-key-hidpi/mast
 3.选择分辨率(resolution config):
 ```（6） Manual input resolution```  
 4.手动输入分辨率：
-```1680x1050 1440x900 1024x640```  【 参考来自 [MacBook Pro 13](https://www.apple.com/macbook-pro-13/specs/) 】  
+```1680x1050 1440x900 1024x640```  【 参考来自 [MacBook Pro 13](https://www.apple.com.cn/macbook-pro-13/specs/) 】  
 5.上面输入格式为：1680小写字母`x`1050`空格键`1440小写字母`x`900  
 6.重启系统，使其生效    
 7.使用 `RDM` 选择你需要显示的分辨率，带⚡️的才是支持HiDPI 效果的分辨率  
