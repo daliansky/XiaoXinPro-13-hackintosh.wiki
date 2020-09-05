@@ -8,10 +8,10 @@
  ## 网卡(蓝牙)
   - [[AX201-and-AX200]]
   - [[白果拆机网卡]]
-  - [[[DW系列等如：DW1820A](https://blog.daliansky.net/DW1820A_BCM94350ZAE-driver-inserts-the-correct-posture.html) ]]
+  - [DW系列等如：DW1820A](https://blog.daliansky.net/DW1820A_BCM94350ZAE-driver-inserts-the-correct-posture.html)
   - [[BCM94352Z]]
 
-  ## 显示
+  ## 显示(花屏？)
   - [[HiDPi]]
 
   ## 声卡
