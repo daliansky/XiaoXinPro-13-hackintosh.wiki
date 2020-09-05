@@ -129,61 +129,73 @@ IntelBluetoothFirmware.kext  ( Bluetooth 驱动)
 
 # 添加驱动
 接着在 `OC/config.plist` 【 `Clover 不需要在config.plist`】 添加上面提到的三个相关驱动:  
-```xml
-<key>Kernel</key>
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
 <dict>
-    <key>Add</key>
-    <array>
-        <dict>
-            <key>BundlePath</key>
-            <string>itlwmx.kext</string>
-            <key>Comment</key>
-            <string>Intel Wi-Fi</string>
-            <key>Enabled</key>
-            <true/>
-            <key>ExecutablePath</key>
-            <string>Contents/MacOS/itlwmx</string>
-            <key>MaxKernel</key>
-            <string></string>
-            <key>MinKernel</key>
-            <string></string>
-            <key>PlistPath</key>
-            <string>Contents/Info.plist</string>
-        </dict>
-        <dict>
-            <key>BundlePath</key>
-            <string>IntelBluetoothInjector.kext</string>
-            <key>Comment</key>
-            <string>Intel Bluetooth Injector</string>
-            <key>Enabled</key>
-            <true/>
-            <key>ExecutablePath</key>
-            <string></string>
-            <key>MaxKernel</key>
-            <string></string>
-            <key>MinKernel</key>
-            <string></string>
-            <key>PlistPath</key>
-            <string>Contents/Info.plist</string>
-        </dict>
-        <dict>
-            <key>BundlePath</key>
-            <string>IntelBluetoothFirmware.kext</string>
-            <key>Comment</key>
-            <string>Intel Bluetooth Firmware</string>
-            <key>Enabled</key>
-            <true/>
-            <key>ExecutablePath</key>
-            <string>Contents/MacOS/IntelBluetoothFirmware</string>
-            <key>MaxKernel</key>
-            <string></string>
-            <key>MinKernel</key>
-            <string></string>
-            <key>PlistPath</key>
-            <string>Contents/Info.plist</string>
-        </dict>
-    </array>
+	<key>Kernel</key>
+	<dict>
+		<key>Add</key>
+		<array>
+			<dict>
+				<key>Arch</key>
+				<string>x86_64</string>
+				<key>BundlePath</key>
+				<string>itlwmx.kext</string>
+				<key>Comment</key>
+				<string>WIFI</string>
+				<key>Enabled</key>
+				<true/>
+				<key>ExecutablePath</key>
+				<string>Contents/MacOS/itlwmx</string>
+				<key>MaxKernel</key>
+				<string></string>
+				<key>MinKernel</key>
+				<string></string>
+				<key>PlistPath</key>
+				<string>Contents/Info.plist</string>
+			</dict>
+			<dict>
+				<key>Arch</key>
+				<string>x86_64</string>
+				<key>BundlePath</key>
+				<string>IntelBluetoothInjector.kext</string>
+				<key>Comment</key>
+				<string>IntelBluetoothInjector</string>
+				<key>Enabled</key>
+				<true/>
+				<key>ExecutablePath</key>
+				<string>Contents/MacOS/IntelBluetoothInjector</string>
+				<key>MaxKernel</key>
+				<string></string>
+				<key>MinKernel</key>
+				<string></string>
+				<key>PlistPath</key>
+				<string>Contents/Info.plist</string>
+			</dict>
+			<dict>
+				<key>Arch</key>
+				<string>x86_64</string>
+				<key>BundlePath</key>
+				<string>IntelBluetoothFirmware.kext</string>
+				<key>Comment</key>
+				<string>IntelBluetoothFirmware</string>
+				<key>Enabled</key>
+				<true/>
+				<key>ExecutablePath</key>
+				<string>Contents/MacOS/IntelBluetoothFirmware</string>
+				<key>MaxKernel</key>
+				<string></string>
+				<key>MinKernel</key>
+				<string></string>
+				<key>PlistPath</key>
+				<string>Contents/Info.plist</string>
+			</dict>
+		</array>
+	</dict>
 </dict>
+</plist>
 ```
 # 说明操作
 - `在这里 以网卡驱动放入 kexts文件夹 重启系统后生效为例，一定要重启！`，不然不会出现下面的【 以太网 】。另外，存在有线网卡时，也会出现 【 以太网】。
