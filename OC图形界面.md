@@ -17,6 +17,6 @@ OC 后面的版本陆续为这个UI界面“添砖加瓦”,添加新UI 功能�
 `这里只讲UI 设置`，  
 打开 `config.plist` 设置`两个最关键的地方`：
 1. 设置 `Misc/Boot/PickerMode` 为 `External`；  
-2. 去除`#`号，开启 `UEFI/Drivers/OpenCanopy.efi`。  
+2. 找到 `UEFI/Drivers/OpenCanopy.efi`，去除`#`号启动此驱动；如果没有`OpenCanopy.efi`，请手动添加 `同版本OC自带的OpenCanopy.efi`。
 
 重启生效！
