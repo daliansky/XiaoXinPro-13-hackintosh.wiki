@@ -29,7 +29,8 @@ IntelBluetoothFirmware.kext  ( Bluetooth 驱动)
 
 # AX201(AX200) 的使用教程
 参考 `config.plist` 中的驱动设置：  
-[config-Intel无线和蓝牙驱动列表.plist](https://github.com/daliansky/XiaoXinPro-13-hackintosh/blob/master/config-Intel%E6%97%A0%E7%BA%BF%E5%92%8C%E8%93%9D%E7%89%99%E9%A9%B1%E5%8A%A8%E5%88%97%E8%A1%A8.plist)
+[config-Intel无线和蓝牙驱动列表.plist](https://github.com/daliansky/XiaoXinPro-13-hackintosh/blob/master/config-Intel%E6%97%A0%E7%BA%BF%E5%92%8C%E8%93%9D%E7%89%99%E9%A9%B1%E5%8A%A8%E5%88%97%E8%A1%A8.plist)  
+PS: 上面参考默认使用驱动为 `AirportItlwm.kext`
 
 
 # AX201(AX200)蓝牙版本
