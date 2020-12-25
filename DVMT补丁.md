@@ -3,11 +3,11 @@
 
 注意：
 ```
-以下OC、Clover 仅支持macOS版本到15.6，即15.0～15.6；
+以下OC、Clover 仅支持macOS版本到15.7，即15.0～15.7；
 测试版BIOS修改不分macOS 版本
 ```
 
-## Clover DVMT 补丁(仅支持macOS版本到15.6)
+## Clover DVMT 补丁(仅支持macOS版本到15.7)
 ```
 <key>KextsToPatch</key>
 <array>
@@ -37,7 +37,7 @@
         <key>InfoPlistPatch</key>
         <false/>
         <key>MatchOS</key>
-        <string>10.15.4,10.15.5,10.15.6</string>
+        <string>10.15.4,10.15.5,10.15.6,10.15.7</string>
         <key>Name</key>
         <string>AppleIntelCFLGraphicsFramebuffer</string>
         <key>Replace</key>
@@ -50,7 +50,7 @@
 
 
 
-## OC DVMT 补丁 (仅支持macOS版本到15.6)
+## OC DVMT 补丁 (仅支持macOS版本到15.7)
 ```
 <key>Patch</key>
 <array>
@@ -92,7 +92,7 @@
         <key>Base</key>	
         <string></string>	
         <key>Comment</key>	
-        <string>DVMTpatch-10.15.4,10.15.5,10.15.6</string>	
+        <string>DVMTpatch-10.15.4,10.15.5,10.15.6,10.15.7</string>
         <key>Count</key>	
         <integer>0</integer>	
         <key>Enabled</key>	
@@ -109,7 +109,7 @@
         <data>	
         </data>	
         <key>MaxKernel</key>	
-        <string>19.6.0</string>	
+        <string>19.99.99</string>
         <key>MinKernel</key>	
         <string>19.4.0</string>	
         <key>Replace</key>	
