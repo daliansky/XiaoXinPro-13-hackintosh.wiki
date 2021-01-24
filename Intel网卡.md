@@ -3,6 +3,42 @@
 这里以 `OC` 为例( `Clover`下请自行测试)  
 这里以 `OpenIntelWireless` 组织开源的驱动为例
 
+## 2021-01-24 更新:
+使用 [v1.3.0-alpha-20210-01-24](https://github.com/OpenIntelWireless/itlwm/releases/tag/v1.3.0-alpha), `OC/config.plist` 的 `DeviceProperties` 的 `ASPM` 设置 可能还会影响到 Wi-Fi 的使用。
+## 问题表现：
+  - Wi-Fi列表为空，关于本机下的Wi-Fi只有`软件版本`, 正常情况下还应该有`接口`
+## 解决方式：
+  - 禁用或注释有关Intel网卡的ASMP 设置
+  - `0x14,0x3` 为 `AX201 的PCI`
+  - `0x1C,0x0` 为 `AX200 或其他普通网卡(DW系统、BCM系统)网卡的PCI`
+```diff
+<key>DeviceProperties</key>
+	<dict>
+		<key>Add</key>
+		<dict>
++			<key>#PciRoot(0x0)/Pci(0x14,0x3)</key>
+			<dict>
+				<key>pci-aspm-default</key>
+				<data>AgAAAA==</data>
+			</dict>
++			<key>#PciRoot(0x0)/Pci(0x14,0x3)/Pci(0x0,0x0)</key>
+			<dict>
+				<key>pci-aspm-default</key>
+				<data>AgEAAA==</data>
+			</dict>
++			<key>#PciRoot(0x0)/Pci(0x1C,0x0)</key>
+			<dict>
+				<key>pci-aspm-default</key>
+				<data>AgAAAA==</data>
+			</dict>
++			<key>#PciRoot(0x0)/Pci(0x0,0x0)/Pci(0x0,0x0)</key>
+			<dict>
+				<key>pci-aspm-default</key>
+				<data>AgEAAA==</data>
+			</dict>
+
+```
+
 
 ## AX201(AX200) 网卡 相关驱动和客户端(可选)
 Wi-Fi 驱动下载：  
