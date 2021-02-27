@@ -45,7 +45,10 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/xzhih/one-key-hidpi/mast
 或  
 ***AAPL,ig-platform-id*** : `0400A53E `  
 ***device-id***: `A53E0004`  
-以上参考[来源](https://github.com/daliansky/XiaoXinPro-13-hackintosh/issues/19#issuecomment-614524180)  
+或  
+***AAPL,ig-platform-id*** : `0500A53E `  
+***device-id***: `A53E0000`  
+以上参考 [来源1](https://github.com/daliansky/XiaoXinPro-13-hackintosh/issues/19#issuecomment-614524180)、[来源2](https://github.com/daliansky/XiaoXinPro-13-hackintosh/issues/97)  
 更多参考 [WhateverGreen/Manual/FAQ.IntelHD.en.md](https://github.com/acidanthera/WhateverGreen/blob/master/Manual/FAQ.IntelHD.en.md) 或 [中文](https://github.com/acidanthera/WhateverGreen/blob/master/Manual/FAQ.IntelHD.cn.md)
 
 
