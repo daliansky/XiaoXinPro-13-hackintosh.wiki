@@ -8,15 +8,15 @@
 
 - [联想小新PRO 13 2019兼macOS Catalina安装教程](https://blog.daliansky.net/Lenovo-Xiaoxin-PRO-13-2019-and-macOS-Catalina-Installation-Tutorial.html)
 
-- [[HiDPi]]
+- [[HiDPi]] 花屏
 
-- [[声卡]]
+- [[声卡]] 偶尔无声
 
 - [[Intel网卡]] AX201、AX200
 
 - [[BCM94360Z4四天线]]
 
-- [[键盘]]
+- [[键盘]] `Command` 与 `Option` 对调
 
 - `特别关注` [[EFI-OC-PRO13使用说明]]
 
