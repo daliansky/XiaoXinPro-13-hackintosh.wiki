@@ -13,7 +13,7 @@ https://github.com/xzhih/one-key-hidpi/tree/dev
 参考上面链接里提到的`本地模式(Local Mode)`，运行 `hidpi.command`  
 
 
-# 选择设置分辨率的软件: RDM
+# 选择设置分辨率的软件: `RDM`
 https://github.com/avibrazil/RDM  此仓库很久没更新  
 https://github.com/usr-sse2/RDM/releases  forked上面仓库更新  
 
@@ -27,7 +27,9 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/xzhih/one-key-hidpi/mast
 ```
 
 ## Big Sur
+```
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/xzhih/one-key-hidpi/dev/hidpi.sh)"
+```
 
 
 以下操作仅参考：  
