@@ -26,3 +26,6 @@
 
   ## 键盘
   - [[键盘]] 如 `Command` 与 `Option` 对调
+
+  ## BIOS
+  - [[BIOS]] 开启TPM(windows11?)

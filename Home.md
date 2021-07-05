@@ -20,6 +20,8 @@
 
 - [[键盘]] (`Command` 与 `Option` 对调）
 
+- [[BIOS]] (开启TPM ？Windows 11？)
+
 - `特别关注` [[EFI-OC-PRO13使用说明]]
 
 
