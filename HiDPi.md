@@ -47,7 +47,13 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/xzhih/one-key-hidpi/dev/
 
 # 注意
 如果出现`闪屏`、`花屏`等现象，尝试设置如下：  
-***机型***：`小新pro13 i7`  
+
+# 机型 
+## `小新pro13 i5`  
+***AAPL,ig-platform-id*** : `00009B3E`  
+***device-id***: `9B3E0000`
+
+## `小新pro13 i7`  
 ***AAPL,ig-platform-id*** : `0500A63E `  
 ***device-id***: `A63E0000`  
 或  
@@ -56,7 +62,14 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/xzhih/one-key-hidpi/dev/
 或  
 ***AAPL,ig-platform-id*** : `0500A53E `  
 ***device-id***: `A53E0000`  
-以上参考 [来源1](https://github.com/daliansky/XiaoXinPro-13-hackintosh/issues/19#issuecomment-614524180)、[来源2](https://github.com/daliansky/XiaoXinPro-13-hackintosh/issues/97)  
+
+
+
+以上参考  
+[i5来源](https://github.com/daliansky/XiaoXinPro-13-hackintosh/blob/v2.1.9/EFI/EFI-OC06-PRO13_by_xianwu/OC/config.plist#L508-L515)  
+[i7来源1](https://github.com/daliansky/XiaoXinPro-13-hackintosh/issues/19#issuecomment-614524180)  
+[i7来源2](https://github.com/daliansky/XiaoXinPro-13-hackintosh/issues/97)  
+
 更多参考 [WhateverGreen/Manual/FAQ.IntelHD.en.md](https://github.com/acidanthera/WhateverGreen/blob/master/Manual/FAQ.IntelHD.en.md) 或 [中文](https://github.com/acidanthera/WhateverGreen/blob/master/Manual/FAQ.IntelHD.cn.md)
 
 
