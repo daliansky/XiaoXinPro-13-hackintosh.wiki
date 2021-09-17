@@ -127,14 +127,14 @@
 ![OC_DVMT_PATCH_0](./images/OC_DVMT_PATCH_0.png)
 ![OC_DVMT_PATCH_1](./images/OC_DVMT_PATCH_1.png)
 
-## 测试版 BIOS 或 第三方个人制作工具
+# 测试版 BIOS 或  第三方个人制作工具
 注意：
 ```
 缺点：刷写BIOS 有风险，后果自负
 优点：设置一次即可，不须理会 DVMT补丁 在未来升级系统版本中失效
 ```
 
-### 测试版BIOS  
+## 测试版BIOS  
 来源说明以及下载地址  
 [来源1 (需要登陆微博下访问) https://weibo.com/1715518577/J6F70jS9l](https://weibo.com/1715518577/J6F70jS9l)  
 [来源2 (内含下载地址，二维码地址【 https://ww.lanzous.com/id491tg 】) http://t.cn/A6L4v5jg ](http://t.cn/A6L4v5jg)  
@@ -163,12 +163,20 @@ B.`CFG =disable`
 ```
 
 
-### 参考@Donald 《修改DVMT Pre-Allocated数值⽅法》  
+## 参考@Donald 《修改DVMT Pre-Allocated数值⽅法》  
 [小新PRO13修改DVMT说明.zip](./files/小新PRO13修改DVMT说明.zip)
 
-待补充 ...   
 
+## 一键工具
+此工具主要功能有：`解锁DVMT、CFGLOCK, 替换开机logo`  
 
+备份下载地址[UEFIBiosPro.zip](./files/UEFIBiosPro.zip)  
+来自 群号:946132482  
+小宝@261854制作  
+```
+MD5 UEFIBiosPro_V0.5.exe
+MD5 (UEFIBiosPro_V0.5.exe) = dc57ea699d2bec84343fcf0ce6604335
+```
 
 
 参考：  
