@@ -4,7 +4,7 @@
 注意：
 ```
 以下OC、Clover 仅支持macOS版本到15.7，即15.0～15.7；
-测试版BIOS修改不分macOS 版本
+改 BIOS 不分 macOS 版本
 ```
 
 ## Clover DVMT 补丁(仅支持macOS版本到15.7)
