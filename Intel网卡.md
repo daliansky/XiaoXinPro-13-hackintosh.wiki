@@ -44,7 +44,7 @@ IntelBluetoothFirmware.kext  ( Bluetooth 驱动)
 
 
 # AX201(AX200)蓝牙版本
-- [查看蓝牙版本](https://www.sordum.org/10772/bluetooth-version-finder-v1-1/)
+- [查看蓝牙版本](https://www.sordum.org/10772/bluetooth-version-finder-v1-2/)
 - macOS 、Windows 下 蓝牙版本不同是驱动问题
 
 ```
